@@ -36,3 +36,5 @@ If you manage a project on Drupal.org, you might have a README.md file in your p
     perl -i -pe"s/&#39;/'/g" README.html
 
 See [this project on the Docker Hub](https://hub.docker.com/r/dcycle/md2html/).
+
+This is a random string to trigger rebuilding: D3719779-9F3C-4850-AE35-FC67E39B4C5B
